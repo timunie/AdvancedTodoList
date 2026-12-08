@@ -19,13 +19,13 @@ jobs:
         with:
           submodules: recursive
           
-      - name: Setup .NET 10
+      - name: Setup .NET 11
         uses: actions/setup-dotnet@v5
         with:
-          dotnet-version: 10.x
+          dotnet-version: 11.x
 
       - name: Install wasm-tools
-        run: dotnet workload install wasm-tools-net10 
+        run: dotnet workload install wasm-tools-net11 
 
       - name: Publish .NET Project
         run: dotnet publish $PROJECT_PATH -c Release --nologo
